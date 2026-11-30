@@ -10,6 +10,7 @@ body {
 
 a {
     color:antiquewhite;
+    font-size:18pt;
 }
 
 a:hover{
@@ -35,8 +36,23 @@ a:hover{
 .column {
     min-width:fit-content;
     width:25%;
-    padding:10px;
     overflow:hidden;
+    display:flex;
+    flex-direction:column;
+}
+
+.category {
+
+}
+
+.projects {
+    width:100%;
+    min-height:fit-content;
+}
+
+.exercises {
+    width:100%;
+    min-height:fit-content;
 }
 
 .one {
