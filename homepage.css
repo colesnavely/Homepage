@@ -4,14 +4,65 @@
 
 body {
     font-family:Arial, Helvetica, sans-serif;
-    background-color:oldlace;
-}
-
-h1 {
-    color:cornflowerblue
+    background-color:black;
+    margin:0;
 }
 
 a {
-    color:cornflowerblue
+    color:antiquewhite;
 }
 
+a:hover{
+    color:yellowgreen;
+    cursor:pointer;
+}
+
+.viewport{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.container{
+    min-width:fit-content;
+    width:55%;
+    min-height:fit-content;
+    display:flex;
+}
+
+.column {
+    min-width:fit-content;
+    width:25%;
+    padding:10px;
+    overflow:hidden;
+}
+
+.one {
+
+}
+
+.two {
+    opacity:0%;
+    pointer-events:none;
+}
+
+.two.visible{
+    opacity:100%;
+    pointer-events:all;
+}
+
+.three {
+
+}
+
+.four {
+    opacity:0%;
+    pointer-events:none;
+}
+
+.four.visible {
+    opacity:100%;
+    pointer-events:all;
+}

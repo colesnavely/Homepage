@@ -1,0 +1,1148 @@
+* {
+    box-sizing:border-box;
+}
+
+@font-face {
+    font-family:'elmhurst-bold';
+    src: url(assets/fonts/Elmhurst\ Bold.otf);
+}
+
+@font-face {
+    font-family:'elmhurst-regular';
+    src: url(assets/fonts/Elmhurst\ Regular.otf);
+}
+
+body{
+    margin:0;
+    background:white;
+    color:black;
+    /* filter:blur(0px); */
+    font-size:20px;
+    letter-spacing: normal;
+    overflow-x:hidden;
+    transition:all 0.5s;
+}
+
+.body-idle{
+    background:#202029;
+    color:#40404e;
+    transition:all 6s 5s;
+    /* filter:blur(0.5px); */
+    /* animation:text-pulse 5s alternate infinite; */
+}
+
+.container {
+    width:100vw;
+    padding:20px;
+    padding-right:80px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.blink-top {
+    background:#0a0a0c;
+    position:fixed;
+    width:120vw;
+    height:0%;
+    top:-10px;
+    left:-10vw;
+    z-index:2;
+}
+
+.blink-bottom {
+    background:#0a0a0c;
+    position:fixed;
+    width:120vw;
+    height:0%;
+    bottom:-10px;
+    left:-10vw;
+    z-index:2;
+}
+
+.blink-solid-top {
+    background:#0a0a0c;
+    position:fixed;
+    width:100%;
+    height:0%;
+    top:0px;
+    left:0px;
+    z-index:2;
+}
+
+.blink-solid-bottom {
+    background:#0a0a0c;
+    position:fixed;
+    width:100%;
+    height:0%;
+    bottom:0px;
+    left:0px;
+    z-index:2;
+}
+
+.blink-top-idle {
+    animation:blink-top 15s;
+}
+
+.blink-bottom-idle {
+    animation:blink-bottom 15s;
+}
+
+.blink-solid-top-idle {
+    animation:blink-solid-top 15s;
+}
+
+.blink-solid-bottom-idle {
+    animation:blink-solid-bottom 15s;
+}
+
+.fuzzy {
+    background:black;
+    position:fixed;
+    border-radius:100%;
+    filter:blur(10px);
+    opacity:0;
+    /* display:none; */
+    z-index:1;
+    pointer-events:none;
+    transition:opacity .5s;
+}
+
+.fuzzy-idle{
+    opacity:1;
+    /* display:block; */
+    z-index:1;
+    transition:opacity 6s 5.5s;
+}
+
+.fuzzy.one{
+    background:red;
+    height:10%;
+    width:7%;
+    top:10%;
+    left:10%;
+    animation:fuzzy-pulse1 2.5s alternate infinite linear;
+}
+
+.fuzzy.two{
+    background:blue;
+    height:10%;
+    width:7%;
+    top:14%;
+    left:35%;
+    animation:fuzzy-pulse2 2.5s alternate infinite linear;
+}
+
+.fuzzy.three{
+    background:green;
+    height:10%;
+    width:7%;
+    top:38%;
+    left:12%;
+    animation:fuzzy-pulse3 2.5s alternate infinite linear;
+}
+
+.fuzzy.four{
+    background:yellow;
+    height:10%;
+    width:7%;
+    top:45%;
+    left:36%;
+    animation:fuzzy-pulse1 2.5s alternate infinite linear;
+}
+
+.fuzzy.five{
+    background:purple;
+    height:10%;
+    width:7%;
+    top:14%;
+    right:8%;
+    animation:fuzzy-pulse3 2.5s alternate infinite linear;
+}
+
+.fuzzy.six{
+    background:brown;
+    height:10%;
+    width:7%;
+    top:4%;
+    right:35%;
+    animation:fuzzy-pulse1 2.5s alternate infinite linear;
+}
+
+.fuzzy.seven{
+    background:orange;
+    height:10%;
+    width:7%;
+    top:30%;
+    right:40%;
+    animation:fuzzy-pulse5 2.5s alternate infinite linear;
+}
+
+.fuzzy.eight{
+    background:black;
+    height:10%;
+    width:7%;
+    top:38%;
+    right:20%;
+    animation:fuzzy-pulse4 2.5s alternate infinite linear;
+}
+
+.fuzzy.nine{
+    background:lightgreen;
+    height:10%;
+    width:7%;
+    bottom:4%;
+    left:12%;
+    animation:fuzzy-pulse1 2.5s alternate infinite linear;
+}
+
+.fuzzy.ten{
+    background:teal;
+    height:10%;
+    width:7%;
+    bottom:18%;
+    left:26%;
+    animation:fuzzy-pulse5 2.5s alternate infinite linear;
+}
+
+.fuzzy.eleven{
+    background:salmon;
+    height:10%;
+    width:7%;
+    bottom:20%;
+    left:45%;
+    animation:fuzzy-pulse3 2.5s alternate infinite linear;
+}
+
+.fuzzy.twelve{
+    background:grey;
+    height:10%;
+    width:7%;
+    bottom:25%;
+    left:4%;
+    animation:fuzzy-pulse2 2.5s alternate infinite linear;
+}
+
+.fuzzy.thirteen{
+    background:greenyellow;
+    height:10%;
+    width:7%;
+    bottom:6%;
+    right:4%;
+    animation:fuzzy-pulse4 2.5s alternate infinite linear;
+}
+
+.fuzzy.fourteen{
+    background:fuchsia;
+    height:10%;
+    width:7%;
+    bottom:4%;
+    right:30%;
+    animation:fuzzy-pulse2 2.5s alternate infinite linear;
+}
+
+.fuzzy.fifteen{
+    background:pink;
+    height:10%;
+    width:7%;
+    bottom:34%;
+    right:35%;
+    animation:fuzzy-pulse5 2.5s alternate infinite linear;
+}
+
+.fuzzy.sixteen{
+    background:lightskyblue;
+    height:10%;
+    width:7%;
+    bottom:24%;
+    right:16%;
+    animation:fuzzy-pulse1 2.5s alternate infinite linear;
+}
+
+img{
+    float:left;
+    max-width:240px;
+    max-height:160px;
+    margin: 10px 10px 0 0;
+    filter: hue-rotate(0deg) brightness(100%) blur(0px);
+    scale:1;
+    position:absolute;
+    z-index:1;
+    transition:all 0.5s;
+}
+
+.img-idle{
+    /* float:left;
+    max-width:240px;
+    max-height:160px;
+    margin: 10px 10px 0 0;
+    filter: hue-rotate(-270deg) brightness(60%) blur(3px);
+    scale:1;
+    position:absolute;
+    z-index:1;
+    transition:all 6s 4s; */
+    animation:img-pulse 2.5s 9s alternate infinite linear;
+}
+
+img:hover{
+    scale:2.5;
+}
+
+.gb{
+    display:none;
+    transition:all 0s;
+}
+
+.gb.reveal{
+    display:inline;
+}
+
+.tp{
+    display:none;
+    transition:all 0s;
+}
+
+.tp.reveal{
+    display:inline;
+}
+
+.sl{
+    display:none;
+    transition:all 0s;
+}
+
+.sl.reveal{
+    display:inline;
+}
+
+.rb{
+    display:none;
+    transition:all 0s;
+}
+
+.rb.reveal{
+    display:inline;
+}
+
+.sc{
+    display:none;
+    transition:all 0s;
+}
+
+.sc.reveal{
+    display:inline;
+}
+
+.pf{
+    display:none;
+    transition:all 0s;
+}
+
+.pf.reveal{
+    display:inline;
+}
+
+.bl{
+    display:none;
+    transition:all 0s;
+}
+
+.bl.reveal{
+    display:inline;
+}
+
+.ag{
+    display:none;
+    transition:all 0s;
+}
+
+.ag.reveal{
+    display:inline;
+}
+
+.rx{
+    display:none;
+    transition:all 0s;
+}
+
+.rx.reveal{
+    display:inline;
+}
+
+.ri{
+    display:none;
+    transition:all 0s;
+}
+
+.ri.reveal{
+    display:inline;
+}
+
+.tl{
+    display:none;
+    transition:all 0s;
+}
+
+.tl.reveal{
+    display:inline;
+}
+
+.md{
+    display:none;
+    transition:all 0s;
+}
+
+.md.reveal{
+    display:inline;
+}
+
+.kw{
+    display:none;
+    transition:all 0s;
+}
+
+.kw.reveal{
+    display:inline;
+}
+
+.wg{
+    display:none;
+    transition:all 0s;
+}
+
+.wg.reveal{
+    display:inline;
+}
+
+.uf{
+    display:none;
+    transition:all 0s;
+}
+
+.uf.reveal{
+    display:inline;
+}
+
+.cs{
+    display:none;
+    transition:all 0s;
+}
+
+.cs.reveal{
+    display:inline;
+}
+
+.ml{
+    display:none;
+    transition:all 0s;
+}
+
+.ml.reveal{
+    display:inline;
+}
+
+.pa{
+    display:none;
+    transition:all 0s;
+}
+
+.pa.reveal{
+    display:inline;
+}
+
+.pk{
+    display:none;
+    transition:all 0s;
+}
+
+.pk.reveal{
+    display:inline;
+}
+
+.vk{
+    display:none;
+    transition:all 0s;
+}
+
+.vk.reveal{
+    display:inline;
+}
+
+.ce{
+    display:none;
+    transition:all 0s;
+}
+
+.ce.reveal{
+    display:inline;
+}
+
+.bb{
+    display:none;
+    transition:all 0s;
+}
+
+.bb.reveal{
+    display:inline;
+}
+
+.bd{
+    display:none;
+    transition:all 0s;
+}
+
+.bd.reveal{
+    display:inline;
+}
+
+.hd{
+    display:none;
+    transition:all 0s;
+}
+
+.hd.reveal{
+    display:inline;
+}
+
+.gd{
+    display:none;
+    transition:all 0s;
+}
+
+.gd.reveal{
+    display:inline;
+}
+
+.divider{
+    height:620px;
+}
+
+.top-divider{
+    height:140px;
+}
+
+.title-divider{
+    height:70px;
+}
+
+header{
+    width:50%;
+    height:fit-content;
+    text-align:center;
+    align-items:center;
+}
+
+p.title{
+    font-weight:bold;
+    font-family:elmhurst-bold;
+    filter:blur(4px);
+    scale:1.1;
+    transition:all 1s;
+}
+
+p.title:hover{
+    filter:blur(0px);
+    scale:1;
+    cursor:pointer;
+}
+
+.info {
+    width:100%;
+    display:flex;
+    filter:blur(4px);
+    transition:0.5s;
+}
+
+.info:hover{
+    width:100%;
+    display:flex;
+    filter:blur(0px);
+    cursor:pointer;
+}
+
+.subhead {
+    font-family:elmhurst-regular;
+    font-weight:bold;
+    text-align:left;
+    width:50%;
+    /* filter:blur(4px);
+    transition:0.5s; */
+}
+
+.date {
+    font-family:elmhurst-regular;
+    font-weight:bold;
+    text-align:right;
+    width:50%;
+    /* filter:blur(4px);
+    transition:0.5s; */
+}
+
+/* .subhead:hover{
+    filter:blur(0px);
+    cursor:pointer;
+}
+
+.date:hover{
+    filter:blur(0px);
+    cursor:pointer;
+} */
+
+p {
+    font-family:elmhurst-regular;
+    margin:0;
+}
+
+p.indent{
+    text-indent:30px;
+}
+
+p.center{
+    text-align:center;
+}
+
+p.italic{
+    font-style:italic;
+    text-align:justify;
+}
+
+.link{
+    color:blue;
+    text-decoration:underline;
+    transition:all 0.5s;
+}
+
+.link-idle{
+    color:#40404e;
+    transition:all 5s;
+}
+
+.link:hover{
+    cursor:pointer;
+}
+
+main {
+    width:55%;
+}
+
+@keyframes img-pulse {
+    0%{
+        max-width:240px;
+        max-height:160px;
+        filter: hue-rotate(-270deg) blur(3px);
+    }
+    25%{
+        max-width:250px;
+        max-height:165px;
+        filter: hue-rotate(-226deg) blur(3px);
+    }
+    50%{
+        max-width:240px;
+        max-height:160px;
+        filter: hue-rotate(-184deg) blur(3px);
+    }
+    75%{
+        max-width:250px;
+        max-height:165px;
+        filter: hue-rotate(-142deg) blur(3px);
+    }
+    100%{
+        max-width:240px;
+        max-height:160px;
+        filter: hue-rotate(-100deg) blur(3px);
+    }
+}
+
+@keyframes fuzzy-pulse1 {
+    0%{
+        background-color:pink;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    25%{
+        background-color:lightgreen;
+        scale:1.2;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    50%{
+        background-color:pink;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    75%{
+        background-color:lightgreen;
+        scale:1.2;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    100%{
+        background-color:pink;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+}
+
+@keyframes fuzzy-pulse2 {
+    0%{
+        background-color:pink;
+        scale:1.2;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    25%{
+        background-color:white;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:80; */
+    }
+    50%{
+        background-color:pink;
+        scale:1.2;
+        filter:blur(10px);
+        /* opacity:80; */
+    }
+    75%{
+        background-color:white;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    100%{
+        background-color:pink;
+        scale:1.2;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+}
+
+@keyframes fuzzy-pulse3 {
+    0%{
+        background-color:lightgreen;
+        scale:1.5;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    25%{
+        background-color:white;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:50; */
+    }
+    50%{
+        background-color:lightgreen;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    75%{
+        background-color:white;
+        scale:1.5;
+        filter:blur(10px);
+        /* opacity:50; */
+    }
+    100%{
+        background-color:lightgreen;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+}
+
+@keyframes fuzzy-pulse4 {
+    0%{
+        background-color:lightgreen;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:80; */
+    }
+    25%{
+        background-color:lightblue;
+        scale:1.6;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    50%{
+        background-color:lightgreen;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:80; */
+    }
+    75%{
+        background-color:lightblue;
+        scale:0.75;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    100%{
+        background-color:lightgreen;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:80; */
+    }
+}
+
+@keyframes fuzzy-pulse5 {
+    0%{
+        background-color:lightblue;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+    25%{
+        background-color:pink;
+        scale:1.4;
+        filter:blur(10px);
+        /* opacity:80; */
+    }
+    50%{
+        background-color:lightblue;
+        scale:1.4;
+        filter:blur(10px);
+        /* opacity:50; */
+    }
+    75%{
+        background-color:pink;
+        scale:1;
+        filter:blur(10px);
+        /* opacity:40; */
+    }
+    100%{
+        background-color:lightblue;
+        scale:1.4;
+        filter:blur(10px);
+        /* opacity:100; */
+    }
+}
+
+@keyframes text-pulse {
+    0%{
+        letter-spacing: normal;
+    }
+    100%{
+        letter-spacing:1px;
+    }
+}
+
+@keyframes blink-top {
+/* Eye open */
+    0%{
+        opacity:100%;
+        filter:blur(5px);
+        height:0%;
+    }
+/* Shut a little */
+    10%{
+        opacity:100%;
+        filter:blur(5px);
+        height:10%;
+    }
+/* Shut more, but slowly */
+    24%{
+        opacity:100%;
+        filter:blur(5px);
+        height:40%;
+    }
+/* Quickly opens */
+    26%{
+        opacity:100%;
+        filter:blur(5px);
+        height:30%;
+    }
+/* Slowly opens a bit more */
+    32%{
+        opacity:100%;
+        filter:blur(5px);
+        height:25%;
+    }
+/* Slowly shutting again */
+    42%{
+        opacity:100%;
+        filter:blur(10px);
+        height:30%;
+    }
+/* Subtly open */
+    48%{
+        opacity:100%;
+        filter:blur(10px);
+        height:22%;
+    }
+/* Medium slow closing */
+    54%{
+        opacity:100%;
+        filter:blur(20px);
+        height:40%;
+    }
+/* Shut */
+    60%{
+        opacity:100%;
+        filter:blur(20px);
+        height:50%;
+    }
+/* Disappear */
+    66%{
+        opacity:0%;
+        filter:blur(20px);
+        height:50%;
+    }
+/* Reset */
+    68%{
+        opacity:0%;
+        filter:blur(0px);
+        height:0%;
+    }
+}
+
+@keyframes blink-bottom {
+/* Eye open */
+    0%{
+        opacity:100%;
+        filter:blur(5px);
+        height:0%;
+    }
+/* Shut a little */
+    10%{
+        opacity:100%;
+        filter:blur(5px);
+        height:10%;
+    }
+/* Shut more, but slowly */
+    24%{
+        opacity:100%;
+        filter:blur(5px);
+        height:40%;
+    }
+/* Quickly opens */
+    26%{
+        opacity:100%;
+        filter:blur(5px);
+        height:30%;
+    }
+/* Slowly opens a bit more */
+    32%{
+        opacity:100%;
+        filter:blur(5px);
+        height:25%;
+    }
+/* Slowly shutting again */
+    42%{
+        opacity:100%;
+        filter:blur(10px);
+        height:30%;
+    }
+/* Subtly open */
+    48%{
+        opacity:100%;
+        filter:blur(10px);
+        height:22%;
+    }
+/* Medium slow closing */
+    54%{
+        opacity:100%;
+        filter:blur(20px);
+        height:40%;
+    }
+/* Shut */
+    60%{
+        opacity:100%;
+        filter:blur(20px);
+        height:50%;
+    }
+/* Disappear */
+    66%{
+        opacity:0%;
+        filter:blur(20px);
+        height:50%;
+    }
+/* Reset */
+    68%{
+        opacity:0%;
+        filter:blur(0px);
+        height:0%;
+    }
+}
+
+@keyframes blink-solid-top {
+/* Eye open */
+    0%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:0%;
+    }
+/* Shut a little */
+    10%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:5%;
+    }
+/* Shut more, but slowly */
+    24%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:20%;
+    }
+/* Quickly opens */
+    26%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:15%;
+    }
+/* Slowly opens a bit more */
+    32%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:12%;
+    }
+/* Slowly shutting again */
+    42%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:15%;
+    }
+/* Subtly open */
+    48%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:11%;
+    }
+/* Medium slow closing */
+    54%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:20%;
+    }
+/* Shut */
+    60%{
+        top:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:50%;
+    }
+/* Disappear */
+    66%{
+        top:0px;
+        left:0px;
+        opacity:0%;
+        filter:blur(2px);
+        height:50%;
+    }
+/* Reset */
+    68%{
+        top:0px;
+        left:0px;
+        opacity:0%;
+        filter:blur(2px);
+        height:0%;
+    }
+}
+
+@keyframes blink-solid-bottom {
+/* Eye open */
+    0%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:0%;
+    }
+/* Shut a little */
+    10%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:5%;
+    }
+/* Shut more, but slowly */
+    24%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:20%;
+    }
+/* Quickly opens */
+    26%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:15%;
+    }
+/* Slowly opens a bit more */
+    32%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:12%;
+    }
+/* Slowly shutting again */
+    42%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:15%;
+    }
+/* Subtly open */
+    48%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:11%;
+    }
+/* Medium slow closing */
+    54%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:20%;
+    }
+/* Shut */
+    60%{
+        bottom:0px;
+        left:0px;
+        opacity:100%;
+        filter:blur(2px);
+        height:50%;
+    }
+/* Disappear */
+    66%{
+        bottom:0px;
+        left:0px;
+        opacity:0%;
+        filter:blur(2px);
+        height:50%;
+    }
+/* Reset */
+    68%{
+        bottom:0px;
+        left:0px;
+        opacity:0%;
+        filter:blur(2px);
+        height:0%;
+    }
+}
