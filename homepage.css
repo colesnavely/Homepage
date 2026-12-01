@@ -10,12 +10,12 @@ body {
 
 a {
     color:antiquewhite;
-    font-size:18pt;
+    font-size:14pt;
 }
 
 a:hover{
     color:yellowgreen;
-    cursor:pointer;
+    cursor:default;
 }
 
 .viewport{
@@ -39,6 +39,7 @@ a:hover{
     overflow:hidden;
     display:flex;
     flex-direction:column;
+    padding: 10px;
 }
 
 .category {
@@ -50,10 +51,19 @@ a:hover{
     min-height:fit-content;
 }
 
+.projects.green {
+    color:yellowgreen;
+}
+
 .exercises {
     width:100%;
     min-height:fit-content;
 }
+
+.exercises.green {
+    color:yellowgreen;
+}
+
 
 .one {
 

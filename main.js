@@ -10,15 +10,17 @@
 //     }
 // );
 
-$(".projects").hover(
+$(".one").hover(
     function(){
         $(".two").toggleClass("visible");
+        $(".projects").toggleClass("green");
     }
 );
 
-$(".exercises").hover(
+$(".three").hover(
     function(){
         $(".four").toggleClass("visible");
+        $(".exercises").toggleClass("green");
     }
 );
 
