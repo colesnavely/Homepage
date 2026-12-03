@@ -37,3 +37,9 @@ $(".four").hover(
 );
 
 $(".interact").draggable({containment: ".viewport", scroll:false});
+
+$(".btn1").click(
+    function(){
+        $(".goblin-box").toggleClass("visible");
+    }
+);
