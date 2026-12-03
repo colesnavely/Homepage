@@ -3,42 +3,43 @@
 }
 
 body {
-    background-color:cornflowerblue;
+    background-color:black;
     font-family:Arial, Helvetica, sans-serif;
 }
 
-h1 {
-    color:oldlace;
-}
-
-h3 {
-    color:oldlace;
-}
-
 p {
-    color:oldlace;
+    color:antiquewhite;
     text-align:justify;
 }
 
-a {
-    color:oldlace;
+p:hover{
+    background-color:yellowgreen;
 }
 
-.banner {
-    color:oldlace;
-    font-size:48px;
+a {
+    color:antiquewhite;
+}
+
+a:hover{
+    color:yellowgreen;
 }
 
 .header {
-    border:oldlace 2px solid;
-    color:oldlace;
+    border:antiquewhite 2px solid;
+    color:antiquewhite;
     font:24px;
     padding-left:5px;
 }
 
+.header:hover{
+    color:yellowgreen;
+    border:yellowgreen 2px solid;
+    cursor: pointer;
+}
+
 .textbox {
-    background-color:oldlace;
-    color:cornflowerblue;
+    background-color:antiquewhite;
+    color:black;
     font:24px;
     padding:10px 10px;
     overflow: auto;

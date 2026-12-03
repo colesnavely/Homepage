@@ -27,28 +27,38 @@ a:hover{
 }
 
 .container{
-    min-width:fit-content;
-    width:55%;
+    max-width:fit-content;
     min-height:fit-content;
     display:flex;
+    /* background:red; */
 }
 
 .column {
-    min-width:fit-content;
+    max-width:fit-content;
     width:25%;
     overflow:hidden;
     display:flex;
     flex-direction:column;
-    padding: 10px;
+    max-height:fit-content;
+    /* background:orange; */
+}
+
+.links {
+    display:flex;
+    flex-direction:column;
+    border:antiquewhite 1px solid;
+    max-height:fit-content;
+    padding:10px;
 }
 
 .category {
-
+    /* background:green; */
+    padding: 10px;
+    border:antiquewhite 1px solid;
 }
 
 .projects {
     width:100%;
-    min-height:fit-content;
 }
 
 .projects.green {
@@ -57,13 +67,11 @@ a:hover{
 
 .exercises {
     width:100%;
-    min-height:fit-content;
 }
 
 .exercises.green {
     color:yellowgreen;
 }
-
 
 .one {
 
@@ -91,4 +99,25 @@ a:hover{
 .four.visible {
     opacity:100%;
     pointer-events:all;
+}
+
+.favicon-container {
+    height:40px;
+    width:40px;
+    bottom:0px;
+    left:0px;
+}
+
+.favicon-container:hover {
+    cursor:pointer;
+}
+
+.favicon {
+    width:100%;
+    height:100%;
+}
+
+.divider {
+    width:10px;
+    /* background:purple */
 }
