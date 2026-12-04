@@ -36,10 +36,18 @@ $(".four").hover(
     }
 );
 
-$(".interact").draggable({containment: ".viewport", scroll:false});
+$(".interact").draggable({containment: ".viewport", scroll:false, grid: [16,16], stack:".interact", snap:true});
 
 $(".btn1").click(
     function(){
         $(".goblin-box").toggleClass("visible");
     }
 );
+
+$(".favicon-container").click(
+    function(){
+        $(".textbox").toggleClass("visible");
+    }
+);
+
+$(".resize").draggable({containment: ".viewport", scroll:false, grid: [16,16], stack:".interact", snap:true}).resizable({grid:[16,16]});

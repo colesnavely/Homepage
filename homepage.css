@@ -37,13 +37,21 @@ a:hover{
     /* background:red; */
 }
 
+.top {
+    display:flex;
+}
+
+.bottom {
+    display:flex;
+}
+
 .column {
-    max-width:fit-content;
+    min-width:fit-content;
     width:25%;
     overflow:hidden;
     display:flex;
     flex-direction:column;
-    max-height:fit-content;
+    min-height:fit-content;
     /* background:orange; */
 }
 
@@ -110,10 +118,13 @@ a:hover{
     width:40px;
     bottom:0px;
     left:0px;
+    padding:1px;
 }
 
 .favicon-container:hover {
     cursor:url("1-assets/goblinfinger2.png"), default;
+    border:yellowgreen 1px solid;
+    padding:0px;
 }
 
 .favicon {
@@ -143,8 +154,13 @@ a:hover{
     right:20px;
     width:60px;
     height:60px;
+    border-radius:8%;
     opacity:0%;
     pointer-events:none;
+}
+
+.goblin-box:hover {
+    border:rgb(154, 205, 50, 0.5) 1px dotted;
 }
 
 .goblin-box.visible {
@@ -155,4 +171,60 @@ a:hover{
 .goblin {
     width:100%;
     height:100%;
+}
+
+.textbox {
+    position:absolute;
+    background:antiquewhite;
+    font-size:8pt;
+    padding:2px;
+    margin-top:10px;
+    color:black;
+    float:right;
+    opacity:0%;
+    pointer-events:none;
+    overflow:hidden;
+}
+
+.textbox:hover{
+    cursor:url("1-assets/goblinfinger2.png"), default;
+    border:yellowgreen 2px solid;
+    padding:0px;
+}
+
+.textbox.visible {
+    opacity:100%;
+    pointer-events:all;
+}
+
+/* tablet view */
+@media screen and (max-width:900px) {
+    .xdivider{
+        width:10px;
+        min-height:100%;
+    }
+
+    .textbox {
+    width:90px;
+    }
+}
+
+/* mobile view */
+@media screen and (max-width:600px) {
+    .container{
+    max-width:fit-content;
+    min-height:fit-content;
+    display:flex;
+    flex-direction:column;
+    }
+
+    .xdivider{
+        min-width:100%;
+        height:10px;
+    }
+
+    .textbox {
+    width:60px;
+    height:60px;
+    }
 }
