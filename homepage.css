@@ -198,6 +198,20 @@ a:hover{
     pointer-events:all;
 }
 
+.community {
+    position:absolute;
+    border:antiquewhite 1px solid;
+    padding:4px;
+    top:8px;
+    left:8px;
+    width:fit-content;
+    height:fit-content;
+}
+
+.comtext {
+    font-size:11pt;
+}
+
 /* tablet view */
 @media screen and (max-width:900px) {
     .xdivider{
