@@ -46,7 +46,6 @@ a:hover{
 }
 
 .column {
-    min-width:fit-content;
     width:25%;
     overflow:hidden;
     display:flex;
@@ -86,12 +85,13 @@ a:hover{
 }
 
 .one {
-
+    width:100px;
 }
 
 .two {
     opacity:0%;
     pointer-events:none;
+    min-width:fit-content;
 }
 
 .two.visible{
@@ -100,12 +100,13 @@ a:hover{
 }
 
 .three {
-
+    width:100px;
 }
 
 .four {
     opacity:0%;
     pointer-events:none;
+    min-width:fit-content;
 }
 
 .four.visible {
